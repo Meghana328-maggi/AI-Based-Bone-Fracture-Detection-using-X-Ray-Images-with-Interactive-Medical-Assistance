@@ -1,0 +1,52 @@
+{
+  "Hand": {
+    "weights": [
+      "models/hand_best.pt",
+      "best.pt"
+    ],
+    "validated": true,
+    "notes": "Preserved 7-class YOLOv8n hand fracture detector (Class_0..Class_6)."
+  },
+  "Wrist": {
+    "weights": [
+      "models/wrist_best.pt"
+    ],
+    "validated": true,
+    "notes": "Validated YOLOv8n Wrist detector (Test mAP50=0.6901, P=0.7013, R=0.6117)."
+  },
+  "Shoulder": {
+    "weights": [
+      "models/shoulder_best.pt"
+    ],
+    "validated": false,
+    "notes": "FracAtlas pure shoulder has only 10 fractured train boxes (0 in val/test); awaiting more bounding-box data."
+  },
+  "Knee": {
+    "weights": [
+      "models/knee_best.pt"
+    ],
+    "validated": false,
+    "notes": "Classification-only dataset (MultiBoneX); awaiting bounding-box annotations via manual_downloads."
+  },
+  "Elbow": {
+    "weights": [
+      "models/elbow_best.pt"
+    ],
+    "validated": false,
+    "notes": "Classification-only dataset (MultiBoneX); awaiting bounding-box annotations via manual_downloads."
+  },
+  "Arm": {
+    "weights": [
+      "models/arm_best.pt"
+    ],
+    "validated": false,
+    "notes": "Classification-only dataset (MultiBoneX Forearm+Humerus); awaiting bounding-box annotations via manual_downloads."
+  },
+  "Ankle": {
+    "weights": [
+      "models/ankle_best.pt"
+    ],
+    "validated": false,
+    "notes": "Classification-only dataset (MultiBoneX); awaiting bounding-box annotations via manual_downloads."
+  }
+}

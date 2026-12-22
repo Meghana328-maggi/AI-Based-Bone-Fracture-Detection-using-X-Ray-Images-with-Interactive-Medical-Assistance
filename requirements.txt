@@ -1,0 +1,15 @@
+ultralytics==8.4.96
+torch==2.13.0
+torchvision==0.28.0
+numpy==2.5.1
+streamlit==1.60.0
+opencv-python==5.0.0.93
+pillow==12.3.0
+reportlab==5.0.0
+google-genai==2.14.0
+pandas==3.0.5
+PyYAML==6.0.3
+pyarrow==24.0.0
+requests==2.34.2
+scikit-learn==1.9.1
+faiss-cpu==1.16.0

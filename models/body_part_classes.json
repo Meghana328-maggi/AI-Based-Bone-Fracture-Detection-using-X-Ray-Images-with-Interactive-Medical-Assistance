@@ -1,0 +1,12 @@
+{
+  "classes": [
+    "Ankle",
+    "Arm",
+    "Elbow",
+    "Hand",
+    "Knee",
+    "Shoulder",
+    "Wrist"
+  ],
+  "architecture": "mobilenet_v3_large"
+}

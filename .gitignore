@@ -1,0 +1,38 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Secret files
+.env
+.streamlit/secrets.toml
+
+# Datasets
+datasets/
+
+# Temporary images
+temp*.jpg
+test*.jpg
+
+# Generated reports and results
+reports/
+results/
+runs/
+uploads/
+*.pdf
+
+# Backup files
+backups/
+app_backup.py
+app_hand_backup.py
+
+# System files
+.DS_Store
+Thumbs.db
+
+uploads/
+
+uploads
