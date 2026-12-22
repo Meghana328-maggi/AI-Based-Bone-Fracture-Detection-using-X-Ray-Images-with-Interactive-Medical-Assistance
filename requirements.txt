@@ -3,7 +3,7 @@ torch==2.13.0
 torchvision==0.28.0
 numpy==2.5.1
 streamlit==1.60.0
-opencv-python==5.0.0.93
+opencv-python-headless==5.0.0.93
 pillow==12.3.0
 reportlab==5.0.0
 google-genai==2.14.0
